@@ -8,6 +8,10 @@ class Cartpage(BasePage):
     light=(By.ID,"add-to-cart-sauce-labs-bike-light")
     out=(By.ID,"react-burger-menu-btn")
     log=(By.ID,"logout_sidebar_link")
+    badge = (By.CLASS_NAME, "shopping_cart_badge")
+
+    def cart_count(self):
+        return self.get_text(self.badge)
     def add_bag(self):
         self.click(self.bag)
     def add_shirt(self):

@@ -8,3 +8,9 @@ def driver():
     yield driver
     print("Test finished....")
     driver.quit()
+from pages.loginpage import LoginPage
+
+@pytest.fixture
+def logged_in_driver(driver):
+    LoginPage(driver).login("standard_user", "secret_sauce")
+    return driver

@@ -13,9 +13,6 @@ def test(driver):
     print("Login Successful")
 
     cart = Cartpage(driver)
-    cart.add_bag()
-    cart.add_shirt()
-    cart.add_light()
     cart.hit_out()
     time.sleep(3)
     cart.logout()
